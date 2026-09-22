@@ -17,4 +17,4 @@ Note: I might be a little avoidant sometimes. I'm still working on it. don't min
 also other thing about me is that I might get upset easily, I'm sorry about that. I try to avoid it but yknowww if it's something that triggers me I might just react and regret it later.
 
 
-Fandoms: FNaF, TheBlackPhone, Creepypasta, IT,Amanda The Adventurer, MLP, DDLC, Danganronpa V3, Tangled The Series, Chucky, Coraline, Among Us, etc
+Fandoms: FNaF, TheBlackPhone, Creepypasta, IT,Amanda The Adventurer, MLP, DDLC, Danganronpa V3, Tangled The Series, Chucky, Coraline, Among Us, Miraculous, Hellsing(kinda), PPT(fans iwc thanks)
