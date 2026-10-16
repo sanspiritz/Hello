@@ -1,7 +1,7 @@
 How ya doing? 
 not  like everyone's gonna read this but anywayyy,
 before you int, I'd appreciate if you read the DNI list.
-DNIs : racists, homophobes, proshippers, darkshippers, zoophils, under 13, traumadumpers, people who make fun of other people, the regular dni stuff yknow... just IWC I guesss?
+DNIs : racists, homophobes, proshippers, darkshippers, zoophils, under 13, traumadumpers, boundary breakers, people who make fun of other people, the regular dni stuff yknow... just IWC I guesss?
 
 If you have an inappropriate pony I'll block you permenantly🥹
 
