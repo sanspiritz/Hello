@@ -9,6 +9,7 @@ For friends, you can definitely talk to me about your day and how it's going
 And even if you wanted to vent, I'll be there! And I won't judge you for what's happening, no need to worry!
 
 Okay noww I think we're gonna have to get into the DNI list 
+
 just the regular stuff, honestly... you knythe drill, racists, homophobes, proshippers, darkshippers, zoophils, under 13, bullies, blablabla
 
 Alsoo! I must say, I'm a little wittle tiny winy avoidant sometimesss it doesn't mean personal beef or anything! It's all good though, that rarely happens
