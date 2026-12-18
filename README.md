@@ -12,7 +12,7 @@ You can tell me about your day, or if you have any facts about your culture and 
 Also, for friends, you can vent to me if you need to! I'll try to help you with all I can.
 But! please remember that I'm also human:( I can't be available everyday
 
-Note: I might be a little avoidant sometimes. I'm still working on it. don't mind me,as for my friends, it's nothing personal. I'll get back on my feet everytime.
+Note: I might be a little avoidant sometimes. I'm still working on it. don't mind me,as for my friends, it's nothing personal! I'll get back on my feet everytime.
 
 
 Fandoms: FNaF, TheBlackPhone, Creepypasta, IT,Amanda The Adventurer, MLP, DDLC, Danganronpa V3, Tangled The Series, Chucky, Coraline, Among Us, Miraculous, Hellsing(kinda), PPT(fans iwc thanks)
