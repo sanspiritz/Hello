@@ -1,6 +1,7 @@
 Heyy so uhh if anyone's reading this hello and thank you for being here noww here's a little about me
 
 Soo I think I can sorta say that I'm a jolly person, don't ever think about being too ridiculous around me. we can be ridiculous together 
+
 You can cuddle with me if you want! I'm fine with that, unlesss I'm with friendsss
 For friends, you can definitely talk to me about your day and how it's going
 And even if you wanted to vent, I'll be there! And I won't judge you for what's happening, no need to worry!
