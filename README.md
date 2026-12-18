@@ -8,6 +8,7 @@ If you have an inappropriate pony I'll block you permenantly🥹
 you can cuddle with me, I'm okay with that! Also, I love making matching ponies, so if you wanted to match you'd most likely get a yes from me.
 
 You can tell me about your day, or if you have any facts about your culture and just how it goes in your country, I'd like to hear it.
+
 Also, for friends, you can vent to me if you need to! I'll try to help you with all I can.
 But! please remember that I'm also human:( I can't be available everyday
 
