@@ -3,7 +3,7 @@ not  like everyone's gonna read this but anywayyy,
 before you int, I'd appreciate if you read the DNI list.
 DNIs : racists, homophobes, proshippers, darkshippers, zoophils, under 13, traumadumpers, boundary breakers, people who make fun of other people, the regular dni stuff yknow... just IWC I guesss?
 
-If you have an inappropriate pony I'll block you permenantly🥹
+If you have an inappropriate pony I'll block you bro
 
 you can cuddle with me, I'm okay with that! Also, I love making matching ponies, so if you wanted to match you'd most likely get a yes from me
 
